@@ -17,3 +17,31 @@ Kullanıcıdan Alınan Sayıları Ayırma ve Küçükten Büyüğe Sıralama
 5) Sonuçlar console’a yazdırılacaktır.
 
 */
+
+let numbers = [];
+let number = Number(prompt("Kaç Adet Sayı Gireceksiniz?"));
+
+for (let i = 0; i < number; i++) {
+  let userNumber = prompt((i + 1) + ". Sayıyı Giriniz");
+  numbers.push(userNumber);
+}
+
+let singleNumbers = [];
+let doubleNumbers = [];
+
+for (number of numbers) {
+  if (number % 2 !== 0) {
+    singleNumbers.push(number);
+  } else if (number % 2 === 0) {
+    doubleNumbers.push(number);
+  }
+}
+console.log(`Tek Sayılar : ${singleNumbers}`);
+console.log(`Çift Sayılar : ${doubleNumbers}`);
+
+numbers.sort((a, b) => a - b);
+
+console.log("Sıralama İşleminden Sonra");
+console.log(`Tüm Sayılar : ${numbers}`);
+console.log(`Tek Sayılar : ${singleNumbers}`);
+console.log(`Çift Sayılar : ${doubleNumbers}`);
